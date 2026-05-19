@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Golf Getaways &mdash; Lead-formulär (demo)</title>
+  <meta name="description" content="Demo-sida för det skräddarsydda lead-formuläret." />
+
+  <!-- Samma fonts som huvudsajten -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Formulärets stilar -->
+  <link rel="stylesheet" href="golf-form.css" />
+
+  <!-- Demo-sidans page-level layout (egen liten stylesheet
+       så vi inte förorenar formulärets CSS) -->
+  <link rel="stylesheet" href="golf-form-demo.css" />
+</head>
+<body>
+  <main class="demo-page">
+    <p class="demo-eyebrow">Lead-formulär &middot; demo</p>
+    <h1 class="demo-title">Hitta din <em>golfresa</em></h1>
+    <p class="demo-lead">
+      Tryck på knappen för att öppna det skräddarsydda flerstegs-formuläret.
+      Demo-sidan använder samma design-tokens som resten av sajten.
+    </p>
+
+    <!-- Trigger-knappen (alla element med data-open-golfform öppnar overlayet) -->
+    <button class="btn-primary" data-open-golfform>Hitta din golfresa</button>
+
+    <p class="demo-foot">
+      Trigger-attribut: <code>data-open-golfform</code> &middot;
+      POST &rarr; <code>golf-form-submit.php</code>
+    </p>
+  </main>
+
+  <script src="golf-form.js"></script>
+</body>
+</html>

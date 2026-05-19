@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# OS / temp
+Thumbs.db
+*.swp

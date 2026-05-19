@@ -1,0 +1,89 @@
+/* =========================================================
+ * Golf Getaways — demo-sidans layout
+ * (separat fil så att golf-form.css håller sig till
+ *  formuläret + trigger-knappen och inget annat)
+ * ========================================================= */
+:root {
+  --d-ink:     #131211;
+  --d-paper:   #f7f3eb;
+  --d-gold:    #a68245;
+  --d-warm:    #d9b677;
+  --d-serif:   "Cardo", Georgia, serif;
+  --d-italic:  "Cormorant Garamond", Georgia, serif;
+  --d-body:    "Poppins", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --d-sans:    "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 50% -10%, rgba(166, 130, 69, .15), transparent 55%),
+    var(--d-ink);
+  color: var(--d-paper);
+  font-family: var(--d-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+.demo-page {
+  min-height: 100vh;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.demo-eyebrow {
+  font-family: var(--d-sans);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--d-gold);
+  margin: 0 0 18px;
+}
+
+.demo-title {
+  font-family: var(--d-serif);
+  font-weight: 400;
+  font-size: clamp(40px, 6vw, 64px);
+  line-height: 1.05;
+  color: var(--d-paper);
+  margin: 0 0 22px;
+}
+.demo-title em {
+  font-family: var(--d-italic);
+  font-style: italic;
+  color: var(--d-warm);
+}
+
+.demo-lead {
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, .65);
+  margin: 0 0 36px;
+  max-width: 440px;
+}
+
+.demo-foot {
+  font-family: var(--d-sans);
+  font-size: 11px;
+  color: rgba(255, 255, 255, .35);
+  margin: 40px 0 0;
+  letter-spacing: .02em;
+}
+.demo-foot code {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 11px;
+  color: var(--d-warm);
+  background: rgba(255, 255, 255, .05);
+  padding: 2px 6px;
+  border-radius: 3px;
+}

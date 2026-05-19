@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Golf Getaways &mdash; Skräddarsydda golfresor</title>
+  <meta name="description" content="Lyxiga, skräddarsydda golfresor till världens vackraste banor." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=26" />
+  <link rel="stylesheet" href="golf-form.css?v=5" />
+</head>
+<body>
+  <!-- Grain overlay (sits above everything, pointer-events:none) -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <nav class="primary-nav primary-nav--left" aria-label="Huvudmeny vänster">
+        <ul>
+          <li class="has-sub" id="megaSub">
+            <a href="#destinations" id="megaTrigger" aria-haspopup="true" aria-expanded="false" aria-controls="megaPanel">DESTINATIONER
+              <span class="chev" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M9 8l4 4-4 4M13 8l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </span>
+            </a>
+          </li>
+          <li><a href="#about">OM OSS</a></li>
+        </ul>
+      </nav>
+
+      <a class="brand" href="#top" aria-label="Golf Getaways – Hem">
+        <img class="brand-logo" src="assets/GGGolfer2-1.png" alt="Golf Getaways" />
+      </a>
+
+      <nav class="primary-nav primary-nav--right" aria-label="Huvudmeny höger">
+        <ul>
+          <li><a href="#news">NYHETER</a></li>
+          <li><a href="#contact">KONTAKT</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Öppna meny" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- ===================== MEGA MENU ===================== -->
+    <div class="mega" id="megaPanel" role="region" aria-label="Destinationer" aria-hidden="true">
+      <div class="mega-inner">
+        <div class="mega-col mega-col--countries">
+          <p class="mega-eyebrow">Länder</p>
+          <ul class="mega-country-list" role="tablist">
+            <li role="tab" data-country="spanien" class="is-active"><a href="#">Spanien <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="turkiet"><a href="#">Turkiet <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="italien"><a href="#">Italien <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="portugal"><a href="#">Portugal <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="grekland"><a href="#">Grekland <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="norge"><a href="#">Norge <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="cypern"><a href="#">Cypern <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="bulgarien"><a href="#">Bulgarien <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="polen"><a href="#">Polen <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="estland"><a href="#">Estland <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="dominikanska"><a href="#">Dominikanska Rep.<span class="mega-arrow">&rarr;</span></a></li>
+          </ul>
+        </div>
+
+        <div class="mega-col mega-col--resorts">
+          <p class="mega-eyebrow">Resorter</p>
+
+          <div class="mega-resort-list is-active" data-resort-list="spanien">
+            <ul>
+              <li><a href="#">So Sotogrande</a></li>
+              <li><a href="#">Salobre</a></li>
+              <li><a href="#">La Cala</a></li>
+              <li><a href="#">Camiral</a></li>
+              <li><a href="#">La Hacienda &ndash; Fairmont</a></li>
+              <li><a href="#">Grand Hyatt La Manga</a></li>
+              <li><a href="#">Infinitum</a></li>
+            </ul>
+          </div>
+          <div class="mega-resort-list" data-resort-list="turkiet">
+            <ul>
+              <li><a href="#">Cornelia Diamond</a></li>
+              <li><a href="#">Sueno Golf</a></li>
+              <li><a href="#">Sueno Delux</a></li>
+              <li><a href="#">Lykia World</a></li>
+              <li><a href="#">Sirene</a></li>
+              <li><a href="#">Gloria Serenity</a></li>
+              <li><a href="#">Gloria Verde</a></li>
+              <li><a href="#">Gloria Golf</a></li>
+              <li><a href="#">Kempinski The Dome</a></li>
+            </ul>
+          </div>
+          <div class="mega-resort-list" data-resort-list="italien">
+            <ul>
+              <li><a href="#">Antognolla</a></li>
+              <li><a href="#">Marco Simone</a></li>
+            </ul>
+          </div>
+          <div class="mega-resort-list" data-resort-list="portugal">
+            <ul>
+              <li><a href="#">PGA Aroeira</a></li>
+              <li><a href="#">Monte Rei</a></li>
+              <li><a href="#">Ombria</a></li>
+            </ul>
+          </div>
+          <div class="mega-resort-list" data-resort-list="grekland">
+            <ul>
+              <li><a href="costa-navarino.html">Costa Navarino</a></li>
+            </ul>
+          </div>
+          <div class="mega-resort-list" data-resort-list="norge">
+            <ul>
+              <li><a href="#">Lofoten</a></li>
+            </ul>
+          </div>
+          <div class="mega-resort-list" data-resort-list="cypern">
+            <ul>
+              <li><a href="#">Aphrodite Hills</a></li>
+            </ul>
+          </div>
+          <div class="mega-resort-list" data-resort-list="bulgarien">
+            <ul>
+              <li><a href="#">Thracian Cliffs</a></li>
+            </ul>
+          </div>
+          <div class="mega-resort-list" data-resort-list="polen">
+            <ul>
+              <li><a href="#">Sand Valley</a></li>
+            </ul>
+          </div>
+          <div class="mega-resort-list" data-resort-list="estland">
+            <ul>
+              <li><a href="#">Pärnu Bay Links</a></li>
+            </ul>
+          </div>
+          <div class="mega-resort-list" data-resort-list="dominikanska">
+            <ul>
+              <li><a href="#">Punta Cana</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mega-col mega-col--feature">
+          <a href="#destinations" class="mega-feature">
+            <div class="mega-feature-img" style="background-image:url('assets/GGC_VC_2nd_3-scaled.jpeg')"></div>
+            <div class="mega-feature-meta">
+              <span class="mega-eyebrow">Höjdpunkt</span>
+              <h5>Costa Navarino</h5>
+              <p>Fairways i hjärtat av Peloponnesos &mdash; kustnära banor, grekiskt ljus och hotell i världsklass.</p>
+              <span class="mega-feature-cta">Utforska <i>&rarr;</i></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true" role="dialog" aria-label="Meny">
+      <div class="md-head">
+        <a class="md-brand" href="#top">
+          <img class="brand-logo" src="assets/GGGolfer2-1.png" alt="Golf Getaways" />
+        </a>
+        <button class="md-close" id="mdClose" aria-label="Stäng meny">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <nav class="md-nav" aria-label="Mobilmeny">
+        <ul>
+          <li><a href="#top">Hem</a></li>
+
+          <li class="md-accordion">
+            <button class="md-acc-trigger" aria-expanded="false">
+              <span>Destinationer</span>
+              <span class="md-plus" aria-hidden="true"></span>
+            </button>
+            <div class="md-acc-panel">
+              <ul class="md-countries">
+                <li class="md-acc">
+                  <button class="md-acc-trigger md-acc-trigger--sm" aria-expanded="false"><span>Spanien</span><span class="md-plus" aria-hidden="true"></span></button>
+                  <div class="md-acc-panel">
+                    <ul>
+                      <li><a href="#">So Sotogrande</a></li>
+                      <li><a href="#">Salobre</a></li>
+                      <li><a href="#">La Cala</a></li>
+                      <li><a href="#">Camiral</a></li>
+                      <li><a href="#">La Hacienda &ndash; Fairmont</a></li>
+                      <li><a href="#">Grand Hyatt La Manga</a></li>
+                      <li><a href="#">Infinitum</a></li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="md-acc">
+                  <button class="md-acc-trigger md-acc-trigger--sm" aria-expanded="false"><span>Turkiet</span><span class="md-plus" aria-hidden="true"></span></button>
+                  <div class="md-acc-panel">
+                    <ul>
+                      <li><a href="#">Cornelia Diamond</a></li>
+                      <li><a href="#">Sueno Golf</a></li>
+                      <li><a href="#">Sueno Delux</a></li>
+                      <li><a href="#">Lykia World</a></li>
+                      <li><a href="#">Sirene</a></li>
+                      <li><a href="#">Gloria Serenity</a></li>
+                      <li><a href="#">Gloria Verde</a></li>
+                      <li><a href="#">Gloria Golf</a></li>
+                      <li><a href="#">Kempinski The Dome</a></li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="md-acc">
+                  <button class="md-acc-trigger md-acc-trigger--sm" aria-expanded="false"><span>Italien</span><span class="md-plus" aria-hidden="true"></span></button>
+                  <div class="md-acc-panel">
+                    <ul>
+                      <li><a href="#">Antognolla</a></li>
+                      <li><a href="#">Marco Simone</a></li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="md-acc">
+                  <button class="md-acc-trigger md-acc-trigger--sm" aria-expanded="false"><span>Portugal</span><span class="md-plus" aria-hidden="true"></span></button>
+                  <div class="md-acc-panel">
+                    <ul>
+                      <li><a href="#">PGA Aroeira</a></li>
+                      <li><a href="#">Monte Rei</a></li>
+                      <li><a href="#">Ombria</a></li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="md-acc">
+                  <button class="md-acc-trigger md-acc-trigger--sm" aria-expanded="false"><span>Grekland</span><span class="md-plus" aria-hidden="true"></span></button>
+                  <div class="md-acc-panel"><ul><li><a href="#">Costa Navarino</a></li></ul></div>
+                </li>
+                <li class="md-acc">
+                  <button class="md-acc-trigger md-acc-trigger--sm" aria-expanded="false"><span>Norge</span><span class="md-plus" aria-hidden="true"></span></button>
+                  <div class="md-acc-panel"><ul><li><a href="#">Lofoten</a></li></ul></div>
+                </li>
+                <li class="md-acc">
+                  <button class="md-acc-trigger md-acc-trigger--sm" aria-expanded="false"><span>Cypern</span><span class="md-plus" aria-hidden="true"></span></button>
+                  <div class="md-acc-panel"><ul><li><a href="#">Aphrodite Hills</a></li></ul></div>
+                </li>
+                <li class="md-acc">
+                  <button class="md-acc-trigger md-acc-trigger--sm" aria-expanded="false"><span>Bulgarien</span><span class="md-plus" aria-hidden="true"></span></button>
+                  <div class="md-acc-panel"><ul><li><a href="#">Thracian Cliffs</a></li></ul></div>
+                </li>
+                <li class="md-acc">
+                  <button class="md-acc-trigger md-acc-trigger--sm" aria-expanded="false"><span>Polen</span><span class="md-plus" aria-hidden="true"></span></button>
+                  <div class="md-acc-panel"><ul><li><a href="#">Sand Valley</a></li></ul></div>
+                </li>
+                <li class="md-acc">
+                  <button class="md-acc-trigger md-acc-trigger--sm" aria-expanded="false"><span>Estland</span><span class="md-plus" aria-hidden="true"></span></button>
+                  <div class="md-acc-panel"><ul><li><a href="#">Pärnu Bay Links</a></li></ul></div>
+                </li>
+                <li class="md-acc">
+                  <button class="md-acc-trigger md-acc-trigger--sm" aria-expanded="false"><span>Dominikanska Rep.</span><span class="md-plus" aria-hidden="true"></span></button>
+                  <div class="md-acc-panel"><ul><li><a href="#">Punta Cana</a></li></ul></div>
+                </li>
+              </ul>
+            </div>
+          </li>
+
+          <li><a href="#about">Om oss</a></li>
+          <li><a href="#news">Nyheter</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="md-foot">
+        <p class="md-foot-kicker">Kontakt</p>
+        <a href="tel:+46883557" class="md-foot-line">08 &ndash; 83 55 77</a>
+        <a href="mailto:info@golfgetaways.se" class="md-foot-line">info@golfgetaways.se</a>
+        <div class="md-social">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9V14.9H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.5 2.9h-2.4V22A10 10 0 0 0 22 12z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-video">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/zZ2Ocm_hks8?autoplay=1&mute=1&loop=1&playlist=zZ2Ocm_hks8&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3&fs=0&disablekb=1"
+            title="Hero background"
+            allow="autoplay; encrypted-media"
+            referrerpolicy="strict-origin-when-cross-origin"
+            frameborder="0"
+            tabindex="-1"></iframe>
+        </div>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow" data-reveal>Skräddarsydda golfresor</p>
+        <h1 class="hero-title" data-reveal data-reveal-delay="120">
+          <span class="char">G</span><span class="char">O</span><span class="char">L</span><span class="char">F</span><span class="char">&nbsp;</span><span class="char">G</span><span class="char">E</span><span class="char">T</span><span class="char">A</span><span class="char">W</span><span class="char">A</span><span class="char">Y</span><span class="char">S</span>
+        </h1>
+        <p class="hero-tagline" data-reveal data-reveal-delay="300">
+          &mdash; Där drömmar möter fairways och dolda pärlor blir din nästa tee.
+        </p>
+      </div>
+
+      <a class="hero-scroll" href="#destinations" aria-label="Scrolla nedåt">
+        <span class="hero-scroll-line"></span>
+        <span class="hero-scroll-text">Scrolla</span>
+      </a>
+    </section>
+
+    <!-- ===================== DESTINATIONS ===================== -->
+    <section class="destinations" id="destinations">
+      <div class="container destinations-head">
+        <h2 class="section-title" data-reveal>
+          <span class="serif-italic">Resor</span> och destinationer
+        </h2>
+        <p class="section-sub" data-reveal data-reveal-delay="120">Bana för bana, från andalusiska klippor till turkiska kustlinjer &mdash; ett urval av världens mest hyllade golfresor.</p>
+      </div>
+
+      <div class="carousel" data-carousel data-visible="3">
+        <button class="carousel-nav prev" aria-label="Föregående">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+
+        <div class="carousel-viewport">
+          <ul class="carousel-track" data-track>
+            <li class="card" style="--img:url('https://golfgetaways.se/wp-content/uploads/2025/12/077_OLYMPIC-CN_photo-jacob_sjoman_v1_4x3_format-copy-1-1024x768.jpg')"><a class="card-link" href="costa-navarino.html" aria-label="Costa Navarino"></a><div class="card-bg"></div><div class="card-grad"></div><div class="card-meta"><h3>Costa Navarino</h3><span class="card-loc">GREKLAND</span><span class="card-cta">Utforska <i>&rarr;</i></span></div></li>
+            <li class="card" style="--img:url('https://picsum.photos/seed/serenity/900/1100')"><div class="card-bg"></div><div class="card-grad"></div><span class="card-tag">Populärt just nu</span><div class="card-meta"><h3>Gloria Serenity</h3><span class="card-loc">TURKIET</span><span class="card-cta">Utforska <i>&rarr;</i></span></div></li>
+            <li class="card" style="--img:url('https://picsum.photos/seed/kempinski/900/1100')"><div class="card-bg"></div><div class="card-grad"></div><div class="card-meta"><h3>Kempinski The Dome</h3><span class="card-loc">TURKIET</span><span class="card-cta">Utforska <i>&rarr;</i></span></div></li>
+            <li class="card" style="--img:url('https://picsum.photos/seed/sirene/900/1100')"><div class="card-bg"></div><div class="card-grad"></div><div class="card-meta"><h3>Sirene</h3><span class="card-loc">TURKIET</span><span class="card-cta">Utforska <i>&rarr;</i></span></div></li>
+            <li class="card" style="--img:url('https://picsum.photos/seed/suenodelux/900/1100')"><div class="card-bg"></div><div class="card-grad"></div><div class="card-meta"><h3>Sueno Delux</h3><span class="card-loc">TURKIET</span><span class="card-cta">Utforska <i>&rarr;</i></span></div></li>
+            <li class="card" style="--img:url('https://picsum.photos/seed/lykia/900/1100')"><div class="card-bg"></div><div class="card-grad"></div><div class="card-meta"><h3>Lykia World</h3><span class="card-loc">TURKIET</span><span class="card-cta">Utforska <i>&rarr;</i></span></div></li>
+            <li class="card" style="--img:url('https://picsum.photos/seed/gloriaverde/900/1100')"><div class="card-bg"></div><div class="card-grad"></div><div class="card-meta"><h3>Gloria Verde</h3><span class="card-loc">TURKIET</span><span class="card-cta">Utforska <i>&rarr;</i></span></div></li>
+            <li class="card" style="--img:url('https://picsum.photos/seed/gloriagolf/900/1100')"><div class="card-bg"></div><div class="card-grad"></div><div class="card-meta"><h3>Gloria Golf</h3><span class="card-loc">TURKIET</span><span class="card-cta">Utforska <i>&rarr;</i></span></div></li>
+            <li class="card" style="--img:url('https://picsum.photos/seed/suenogolf/900/1100')"><div class="card-bg"></div><div class="card-grad"></div><div class="card-meta"><h3>Sueno Golf</h3><span class="card-loc">TURKIET</span><span class="card-cta">Utforska <i>&rarr;</i></span></div></li>
+            <li class="card" style="--img:url('https://picsum.photos/seed/cornelia/900/1100')"><div class="card-bg"></div><div class="card-grad"></div><div class="card-meta"><h3>Cornelia Diamond</h3><span class="card-loc">TURKIET</span><span class="card-cta">Utforska <i>&rarr;</i></span></div></li>
+            <li class="card" style="--img:url('https://picsum.photos/seed/lacala/900/1100')"><div class="card-bg"></div><div class="card-grad"></div><div class="card-meta"><h3>La Cala</h3><span class="card-loc">SPANIEN</span><span class="card-cta">Utforska <i>&rarr;</i></span></div></li>
+            <li class="card" style="--img:url('https://picsum.photos/seed/marcosimone/900/1100')"><div class="card-bg"></div><div class="card-grad"></div><div class="card-meta"><h3>Marco Simone</h3><span class="card-loc">ITALIEN &ndash; ROM</span><span class="card-cta">Utforska <i>&rarr;</i></span></div></li>
+          </ul>
+        </div>
+
+        <button class="carousel-nav next" aria-label="Nästa">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+
+      <div class="carousel-dots" data-dots aria-hidden="true"></div>
+    </section>
+
+    <!-- ===================== TAGLINE / SPLIT CTA ===================== -->
+    <section class="tagline-cta">
+      <div class="tagline-bg" aria-hidden="true">
+        <img src="assets/GGC_VC_2nd_3-scaled.jpeg" alt="" />
+      </div>
+      <div class="tagline-overlay" aria-hidden="true"></div>
+      <div class="tagline-content">
+        <p class="kicker kicker-light" data-reveal>Golf Getaways</p>
+        <h2 class="tagline-title" data-reveal data-reveal-delay="80">
+          Golfresor som passar dig <span class="serif-italic">privat</span> eller med <span class="serif-italic">företaget</span>
+        </h2>
+        <p class="tagline-sub" data-reveal data-reveal-delay="160">Vi anpassar efter din nivå, ditt gäng och din budget &mdash; från första slag till sista green.</p>
+        <a class="btn-pill" href="#destinations" data-reveal data-reveal-delay="240">
+          <span>Hitta din destination</span>
+          <i>&rarr;</i>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section class="testimonials">
+      <div class="container testimonials-grid">
+        <div class="testimonials-intro">
+          <h2 class="t-title" data-reveal>
+            Berättelser från <br><span class="serif-italic">våra resenärer</span>
+          </h2>
+          <p class="t-sub" data-reveal data-reveal-delay="120">Vad tycker våra kunder som har testat Golf Getways? Här kan du läsa berättelser från våra resenärer.</p>
+        </div>
+
+        <div class="t-carousel carousel" data-carousel data-visible="1" data-autoplay="6500">
+          <span class="t-quote-mark" aria-hidden="true">&ldquo;</span>
+
+          <div class="carousel-viewport">
+            <ul class="carousel-track" data-track>
+              <li class="t-card">
+                <p class="t-quote">En perfekt familjevecka med fantastiska banor och boende i toppklass.</p>
+                <span class="t-divider" aria-hidden="true"></span>
+                <h3>Anna L.</h3>
+                <span class="t-loc">Sotogrande, Spanien</span>
+              </li>
+              <li class="t-card">
+                <p class="t-quote">Vi var ett kompisgäng som åkte över helgen &mdash; allt var planerat in i minsta detalj.</p>
+                <span class="t-divider" aria-hidden="true"></span>
+                <h3>Markus S.</h3>
+                <span class="t-loc">Belek, Turkiet</span>
+              </li>
+              <li class="t-card">
+                <p class="t-quote">Resan var pengarna värd flera gånger om. Bokar redan inför nästa säsong.</p>
+                <span class="t-divider" aria-hidden="true"></span>
+                <h3>Camilla A.</h3>
+                <span class="t-loc">PGA Aroeira, Portugal</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA — TAILORED TRIP ===================== -->
+    <section class="cta-tailored">
+      <div class="container cta-content">
+        <p class="kicker kicker-light" data-reveal>Golf Getaways</p>
+        <h2 class="cta-title" data-reveal data-reveal-delay="80">
+          Boka en skräddarsydd resa<br>utefter dina behov
+        </h2>
+        <p class="cta-sub" data-reveal data-reveal-delay="160">Vi paketerar resan exakt som du vill ha den.</p>
+        <div class="cta-actions" data-reveal data-reveal-delay="240">
+          <a class="btn-outline" href="#contact">
+            <span>Kontakta oss</span>
+            <i>&rarr;</i>
+          </a>
+          <button class="btn-pill" type="button" data-open-golfform>
+            <span>Hitta din golfresa</span>
+            <i>&rarr;</i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NEWSLETTER BAR ===================== -->
+    <section class="newsletter-bar">
+      <div class="newsletter-bg" aria-hidden="true"></div>
+      <div class="container newsletter-grid">
+        <div class="newsletter-copy">
+          <h2 class="nl-title">Signa upp på vårt <span class="serif-italic">nyhetsbrev</span></h2>
+          <p class="nl-sub">Få senaste nytt och erbjudanden inför din nästa drömresa.</p>
+        </div>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); this.reset(); this.classList.add('is-sent')" aria-label="Nyhetsbrev">
+          <label class="visually-hidden" for="nlEmail1">Email Address</label>
+          <input id="nlEmail1" type="email" required placeholder="din@email.se" autocomplete="email" />
+          <button type="submit">
+            <span>SKICKA</span>
+            <i>&rarr;</i>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="#top" aria-label="Golf Getaways">
+          <img class="brand-logo" src="assets/GGGolfer2-1.png" alt="Golf Getaways" />
+        </a>
+        <p class="footer-tagline"><em>&mdash; Skräddarsydda golfresor sedan 2024.</em></p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Länkar</h4>
+        <ul class="footer-links">
+          <li><a href="#top">Hem</a></li>
+          <li><a href="#destinations">Destinationer</a></li>
+          <li><a href="#about">Om oss</a></li>
+          <li><a href="#news">Nyheter</a></li>
+          <li><a href="#partners">Samarbetspartners</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+          <li><a href="#terms">Villkor</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <ul class="footer-contact">
+          <li>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            GGA AB 559501-0579
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Kyrkogatan 1, 172 32 Sundbyberg
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+46883557">08 &ndash; 83 55 77</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:info@golfgetaways.se">info@golfgetaways.se</a>
+          </li>
+        </ul>
+        <div class="social">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9V14.9H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.5 2.9h-2.4V22A10 10 0 0 0 22 12z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col footer-col--nl">
+        <h4 class="footer-nl-title">Nyhetsbrev</h4>
+        <p class="footer-nl-sub">Få senaste nytt och erbjudanden inför din nästa drömresa.</p>
+        <form class="footer-newsletter" onsubmit="event.preventDefault(); this.reset(); this.classList.add('is-sent')" aria-label="Nyhetsbrev (footer)">
+          <label class="visually-hidden" for="nlEmail2">Email Address</label>
+          <input id="nlEmail2" type="email" required placeholder="din@email.se" autocomplete="email" />
+          <button type="submit">
+            <span>Skicka</span>
+            <i>&rarr;</i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Golf Getaways. Alla rättigheter förbehållna.</p>
+      <p class="footer-credit"><em>Designad i Sverige.</em></p>
+    </div>
+  </footer>
+
+  <script src="script.js?v=9"></script>
+  <script src="golf-form.js?v=3" defer></script>
+</body>
+</html>

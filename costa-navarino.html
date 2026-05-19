@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Costa Navarino &mdash; Golf Getaways</title>
+  <meta name="description" content="Costa Navarino i Grekland — fyra signaturbanor, The Westin Resort och Joniska havets exklusiva golfdestination." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=26" />
+  <link rel="stylesheet" href="golf-form.css?v=5" />
+</head>
+<body class="page-subpage">
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <nav class="primary-nav primary-nav--left" aria-label="Huvudmeny vänster">
+        <ul>
+          <li class="has-sub" id="megaSub">
+            <a href="index.html#destinations" id="megaTrigger" aria-haspopup="true" aria-expanded="false" aria-controls="megaPanel">DESTINATIONER
+              <span class="chev" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M9 8l4 4-4 4M13 8l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </span>
+            </a>
+          </li>
+          <li><a href="index.html#about">OM OSS</a></li>
+        </ul>
+      </nav>
+
+      <a class="brand" href="index.html#top" aria-label="Golf Getaways – Hem">
+        <img class="brand-logo" src="assets/GGGolfer2-1.png" alt="Golf Getaways" />
+      </a>
+
+      <nav class="primary-nav primary-nav--right" aria-label="Huvudmeny höger">
+        <ul>
+          <li><a href="index.html#news">NYHETER</a></li>
+          <li><a href="index.html#contact">KONTAKT</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Öppna meny" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- ===================== MEGA MENU ===================== -->
+    <div class="mega" id="megaPanel" role="region" aria-label="Destinationer" aria-hidden="true">
+      <div class="mega-inner">
+        <div class="mega-col mega-col--countries">
+          <p class="mega-eyebrow">Länder</p>
+          <ul class="mega-country-list" role="tablist">
+            <li role="tab" data-country="spanien"><a href="index.html#destinations">Spanien <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="turkiet"><a href="index.html#destinations">Turkiet <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="italien"><a href="index.html#destinations">Italien <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="portugal"><a href="index.html#destinations">Portugal <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="grekland" class="is-active"><a href="costa-navarino.html">Grekland <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="norge"><a href="index.html#destinations">Norge <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="cypern"><a href="index.html#destinations">Cypern <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="bulgarien"><a href="index.html#destinations">Bulgarien <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="polen"><a href="index.html#destinations">Polen <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="estland"><a href="index.html#destinations">Estland <span class="mega-arrow">&rarr;</span></a></li>
+            <li role="tab" data-country="dominikanska"><a href="index.html#destinations">Dominikanska Rep.<span class="mega-arrow">&rarr;</span></a></li>
+          </ul>
+        </div>
+
+        <div class="mega-col mega-col--resorts">
+          <p class="mega-eyebrow">Resorter</p>
+          <div class="mega-resort-list is-active" data-resort-list="grekland">
+            <ul>
+              <li><a href="costa-navarino.html">Costa Navarino</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mega-col mega-col--feature">
+          <a href="costa-navarino.html" class="mega-feature">
+            <div class="mega-feature-img" style="background-image:url('https://golfgetaways.se/wp-content/uploads/2025/12/077_OLYMPIC-CN_photo-jacob_sjoman_v1_4x3_format-copy-1-1024x768.jpg')"></div>
+            <div class="mega-feature-meta">
+              <span class="mega-eyebrow">Höjdpunkt</span>
+              <h5>Costa Navarino</h5>
+              <p>Fairways i hjärtat av Peloponnesos &mdash; kustnära banor, grekiskt ljus och hotell i världsklass.</p>
+              <span class="mega-feature-cta">Utforska <i>&rarr;</i></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile drawer (mirrors index.html) -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true" role="dialog" aria-label="Meny">
+      <div class="md-head">
+        <a class="md-brand" href="index.html#top">
+          <img class="brand-logo" src="assets/GGGolfer2-1.png" alt="Golf Getaways" />
+        </a>
+        <button class="md-close" id="mdClose" aria-label="Stäng meny">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <nav class="md-nav" aria-label="Mobilmeny">
+        <ul>
+          <li><a href="index.html#top">Hem</a></li>
+
+          <li class="md-accordion">
+            <button class="md-acc-trigger" aria-expanded="false">
+              <span>Destinationer</span>
+              <span class="md-plus" aria-hidden="true"></span>
+            </button>
+            <div class="md-acc-panel">
+              <ul class="md-countries">
+                <li class="md-acc">
+                  <button class="md-acc-trigger md-acc-trigger--sm" aria-expanded="false"><span>Spanien</span><span class="md-plus" aria-hidden="true"></span></button>
+                  <div class="md-acc-panel"><ul><li><a href="index.html#destinations">So Sotogrande</a></li><li><a href="index.html#destinations">Salobre</a></li><li><a href="index.html#destinations">La Cala</a></li><li><a href="index.html#destinations">Camiral</a></li></ul></div>
+                </li>
+                <li class="md-acc">
+                  <button class="md-acc-trigger md-acc-trigger--sm" aria-expanded="false"><span>Turkiet</span><span class="md-plus" aria-hidden="true"></span></button>
+                  <div class="md-acc-panel"><ul><li><a href="index.html#destinations">Cornelia Diamond</a></li><li><a href="index.html#destinations">Sueno Golf</a></li><li><a href="index.html#destinations">Gloria Serenity</a></li><li><a href="index.html#destinations">Kempinski The Dome</a></li></ul></div>
+                </li>
+                <li class="md-acc">
+                  <button class="md-acc-trigger md-acc-trigger--sm" aria-expanded="true"><span>Grekland</span><span class="md-plus" aria-hidden="true"></span></button>
+                  <div class="md-acc-panel"><ul><li><a href="costa-navarino.html">Costa Navarino</a></li></ul></div>
+                </li>
+                <li class="md-acc">
+                  <button class="md-acc-trigger md-acc-trigger--sm" aria-expanded="false"><span>Portugal</span><span class="md-plus" aria-hidden="true"></span></button>
+                  <div class="md-acc-panel"><ul><li><a href="index.html#destinations">PGA Aroeira</a></li><li><a href="index.html#destinations">Monte Rei</a></li></ul></div>
+                </li>
+              </ul>
+            </div>
+          </li>
+
+          <li><a href="index.html#about">Om oss</a></li>
+          <li><a href="index.html#news">Nyheter</a></li>
+          <li><a href="index.html#contact">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="md-foot">
+        <p class="md-foot-kicker">Kontakt</p>
+        <a href="tel:+46883557" class="md-foot-line">08 &ndash; 83 55 77</a>
+        <a href="mailto:info@golfgetaways.se" class="md-foot-line">info@golfgetaways.se</a>
+        <div class="md-social">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9V14.9H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.5 2.9h-2.4V22A10 10 0 0 0 22 12z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero hero--page">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="https://golfgetaways.se/wp-content/uploads/2025/12/077_OLYMPIC-CN_photo-jacob_sjoman_v1_4x3_format-copy-1-1024x768.jpg" alt="" />
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow" data-reveal>Grekland</p>
+        <h1 class="hero-title hero-title--page" data-reveal data-reveal-delay="120">
+          <span class="char">C</span><span class="char">O</span><span class="char">S</span><span class="char">T</span><span class="char">A</span><span class="char">&nbsp;</span><span class="char">N</span><span class="char">A</span><span class="char">V</span><span class="char">A</span><span class="char">R</span><span class="char">I</span><span class="char">N</span><span class="char">O</span>
+        </h1>
+        <p class="hero-tagline" data-reveal data-reveal-delay="300">
+          &mdash; Golf, lyx &amp; grekisk natur. En av Europas mest exklusiva golfdestinationer, vid Joniska havets stränder.
+        </p>
+      </div>
+
+      <a class="hero-scroll" href="#intro" aria-label="Scrolla nedåt">
+        <span class="hero-scroll-line"></span>
+        <span class="hero-scroll-text">Scrolla</span>
+      </a>
+    </section>
+
+    <!-- ===================== INTRO ===================== -->
+    <section class="dest-intro" id="intro">
+      <div class="container dest-intro-grid">
+        <div class="dest-intro-copy">
+          <p class="kicker-gold" data-reveal>Destination</p>
+          <h2 class="section-title section-title--left" data-reveal data-reveal-delay="80">
+            En sömlös symfoni av <span class="serif-italic">sport och Medelhav</span>
+          </h2>
+          <p class="dest-lead" data-reveal data-reveal-delay="160">
+            På Peloponnesos sydvästra spets, där olivlundar möter Joniska havet, ligger Costa Navarino &mdash;
+            en destination som förenar championship-banor med exklusiv resortlyx och ett tusenårigt landskap.
+          </p>
+          <p data-reveal data-reveal-delay="240">
+            Tänk pinjedoftande fairways, vidsträckta havsutsikter och en grekisk vardag i sin renaste form.
+            För den seriösa golfaren &mdash; och för sällskap som värdesätter tid utöver det vanliga.
+          </p>
+        </div>
+        <div class="dest-intro-image" data-reveal data-reveal-delay="200">
+          <img src="https://golfgetaways.se/wp-content/uploads/2025/12/077_OLYMPIC-CN_photo-jacob_sjoman_v1_4x3_format-copy-1-1024x768.jpg" alt="Costa Navarino Olympic Academy Course med utsikt över Joniska havet" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ACCOMMODATION (Westin) ===================== -->
+    <section class="split split--reverse" id="boende">
+      <div class="container split-grid">
+        <div class="split-image" data-reveal>
+          <img src="https://golfgetaways.se/wp-content/uploads/2025/11/General-view-2-1024x683.jpg" alt="The Westin Resort, Costa Navarino" />
+        </div>
+        <div class="split-copy">
+          <p class="kicker-gold" data-reveal>Boende</p>
+          <h2 class="section-title section-title--left" data-reveal data-reveal-delay="80">
+            The Westin Resort &ndash; <span class="serif-italic">boende i toppklass</span>
+          </h2>
+          <p data-reveal data-reveal-delay="160">
+            Placerat högt på en kulle med vyer över havet erbjuder The Westin rymliga rum, två separata poolområden och en av Medelhavets största spa-anläggningar.
+          </p>
+          <ul class="split-list" data-reveal data-reveal-delay="220">
+            <li><span>Anazoe Spa</span> &mdash; 4 000 m², 22 behandlingsrum med antika grekiska terapier</li>
+            <li><span>Två pool-zoner</span> &mdash; familjepool och vuxen-only retreat</li>
+            <li><span>Sju restauranger</span> &mdash; från egyptiskt finkök till strandside taverna</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FOUR SIGNATURE COURSES ===================== -->
+    <section class="courses" id="banor">
+      <div class="container destinations-head">
+        <p class="kicker-gold" data-reveal>Banor</p>
+        <h2 class="section-title" data-reveal data-reveal-delay="80">
+          Fyra signaturbanor &mdash; <span class="serif-italic">golf i världsklass</span>
+        </h2>
+        <p class="section-sub" data-reveal data-reveal-delay="160">
+          Designade av legender. Format efter terrängen, slipade till perfektion.
+        </p>
+      </div>
+
+      <div class="container course-grid">
+        <article class="course-card card" data-reveal style="--img:url('https://golfgetaways.se/wp-content/uploads/2025/09/INFINITUM_Hills_Hole-13b-1024x683.jpg')">
+          <div class="card-bg"></div>
+          <div class="card-grad"></div>
+          <div class="card-meta">
+            <span class="course-designer">Bernhard Langer</span>
+            <h3>The Dunes Course</h3>
+            <p class="course-desc">Linksinspirerad layout längs kustlinjen &mdash; vindkänslig, strategisk, oförglömlig.</p>
+          </div>
+        </article>
+
+        <article class="course-card card" data-reveal data-reveal-delay="80" style="--img:url('https://golfgetaways.se/wp-content/uploads/2025/06/18TH-ASIA_HOTEL_VIEWS-1024x683.jpg')">
+          <div class="card-bg"></div>
+          <div class="card-grad"></div>
+          <div class="card-meta">
+            <span class="course-designer">Robert Trent Jones Jr.</span>
+            <h3>The Bay Course</h3>
+            <p class="course-desc">Olivlundar, olika nivåer och vidsträckta vyer över Navarino-bukten.</p>
+          </div>
+        </article>
+
+        <article class="course-card card" data-reveal data-reveal-delay="160" style="--img:url('https://golfgetaways.se/wp-content/uploads/2025/04/2222-1024x683.webp')">
+          <div class="card-bg"></div>
+          <div class="card-grad"></div>
+          <div class="card-meta">
+            <span class="course-designer">José María Olazábal</span>
+            <h3>The Hills Course</h3>
+            <p class="course-desc">Dramatiska höjdskillnader, klippformationer och tekniska gröna.</p>
+          </div>
+        </article>
+
+        <article class="course-card card" data-reveal data-reveal-delay="240" style="--img:url('https://golfgetaways.se/wp-content/uploads/2025/12/077_OLYMPIC-CN_photo-jacob_sjoman_v1_4x3_format-copy-1-1024x768.jpg')">
+          <div class="card-bg"></div>
+          <div class="card-grad"></div>
+          <div class="card-meta">
+            <span class="course-designer">José María Olazábal</span>
+            <h3>Olympic Academy Course</h3>
+            <p class="course-desc">Costa Navarinos signaturbana &mdash; präglad av antikens Olympia och Joniska havet.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== MORE THAN GOLF ===================== -->
+    <section class="amenities" id="aktiviteter">
+      <div class="container destinations-head">
+        <p class="kicker-gold" data-reveal>Mer än bara golf</p>
+        <h2 class="section-title" data-reveal data-reveal-delay="80">
+          Vad mer <span class="serif-italic">väntar dig</span>
+        </h2>
+      </div>
+
+      <div class="container amenity-grid">
+        <div class="amenity" data-reveal>
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12"/>
+            <circle cx="12" cy="12" r="4"/>
+          </svg>
+          <h4>Spa &amp; wellness</h4>
+          <p>Anazoe Spa på 4 000 m² med 22 behandlingsrum och antika grekiska terapier.</p>
+        </div>
+
+        <div class="amenity" data-reveal data-reveal-delay="80">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6M9 13h6"/>
+          </svg>
+          <h4>Restauranger</h4>
+          <p>Sju restauranger &mdash; från medelhavsk finess till autentisk taverna vid stranden.</p>
+        </div>
+
+        <div class="amenity" data-reveal data-reveal-delay="160">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/>
+          </svg>
+          <h4>Tennis &amp; padel</h4>
+          <p>Professionella banor och coachning för både nybörjare och tävlingsspelare.</p>
+        </div>
+
+        <div class="amenity" data-reveal data-reveal-delay="240">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 18s2-2 5-2 5 2 7 2 5-2 5-2M2 13s2-2 5-2 5 2 7 2 5-2 5-2"/>
+          </svg>
+          <h4>Vattensport</h4>
+          <p>Segling, snorkling, paddleboard och kajak längs Joniska havets klara vatten.</p>
+        </div>
+
+        <div class="amenity" data-reveal data-reveal-delay="80">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/>
+            <path d="M6 17l4-8h5l3 8M10 9h5l-2-5h-3"/>
+          </svg>
+          <h4>Cykling</h4>
+          <p>Guidade turer genom olivlundar, byar och längs kustvägar.</p>
+        </div>
+
+        <div class="amenity" data-reveal data-reveal-delay="160">
+          <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 22V8l5-5 5 5v14M13 22V12l4-4 4 4v10M3 22h18M7 14h2M16 16h2"/>
+          </svg>
+          <h4>Kultur</h4>
+          <p>Utflykter till Pylos, Nestors palats och regionens antika arv.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY ===================== -->
+    <section class="tagline-cta tagline-cta--page" id="varfor">
+      <div class="tagline-bg" aria-hidden="true">
+        <img src="https://golfgetaways.se/wp-content/uploads/2025/12/077_OLYMPIC-CN_photo-jacob_sjoman_v1_4x3_format-copy-1-1024x768.jpg" alt="" />
+      </div>
+      <div class="tagline-overlay" aria-hidden="true"></div>
+      <div class="tagline-content">
+        <p class="kicker kicker-light" data-reveal>Varför Costa Navarino?</p>
+        <h2 class="tagline-title" data-reveal data-reveal-delay="80">
+          En perfekt balans mellan <span class="serif-italic">sport, njutning</span> och natur
+        </h2>
+        <p class="tagline-sub" data-reveal data-reveal-delay="160">
+          För den seriösa golfaren som söker premium-upplevelser i en av Greklands vackraste regioner &mdash;
+          här möts banor i världsklass, ett spa utöver det vanliga och ett tusenårigt landskap.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== PACKAGE ===================== -->
+    <section class="package" id="paket">
+      <div class="container package-grid">
+        <div class="package-copy">
+          <p class="kicker-gold" data-reveal>Förslag på paketering</p>
+          <h2 class="section-title section-title--left" data-reveal data-reveal-delay="80">
+            Costa Navarino &mdash; <span class="serif-italic">7 nätter</span>
+          </h2>
+          <ul class="package-includes" data-reveal data-reveal-delay="160">
+            <li>7 nätters logi i dubbelrum, frukost ingår</li>
+            <li>5 golfronder med buggy</li>
+            <li>Flygplatstransfer från Kalamata</li>
+          </ul>
+          <p class="package-note" data-reveal data-reveal-delay="240">
+            Exkl. flyg. Paketet kan skräddarsys för konferens, kickoff eller företagsretreat.
+          </p>
+        </div>
+
+        <aside class="package-price" data-reveal data-reveal-delay="200">
+          <span class="price-eyebrow">Pris från</span>
+          <span class="price-amount">17 795 SEK</span>
+          <span class="price-unit">per person</span>
+          <button class="btn-pill" type="button" data-open-golfform>
+            <span>Boka din resa</span>
+            <i>&rarr;</i>
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== TAILORED CTA ===================== -->
+    <section class="cta-tailored" id="kontakt-cta">
+      <div class="container cta-content">
+        <p class="kicker kicker-light" data-reveal>Golf Getaways</p>
+        <h2 class="cta-title" data-reveal data-reveal-delay="80">
+          Vill du ha resan <span class="serif-italic">skräddarsydd</span>?
+        </h2>
+        <p class="cta-sub" data-reveal data-reveal-delay="160">Vi paketerar Costa Navarino exakt som ni vill ha det.</p>
+        <div class="cta-actions" data-reveal data-reveal-delay="240">
+          <a class="btn-outline" href="index.html#contact">
+            <span>Kontakta oss</span>
+            <i>&rarr;</i>
+          </a>
+          <button class="btn-pill" type="button" data-open-golfform>
+            <span>Hitta din golfresa</span>
+            <i>&rarr;</i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RELATED ===================== -->
+    <section class="related" id="related">
+      <div class="container destinations-head">
+        <p class="kicker-gold" data-reveal>Fler resmål</p>
+        <h2 class="section-title" data-reveal data-reveal-delay="80">
+          Från <span class="serif-italic">vårt utbud</span>
+        </h2>
+      </div>
+
+      <div class="container related-grid">
+        <a class="card" href="index.html#destinations" data-reveal style="--img:url('https://golfgetaways.se/wp-content/uploads/2025/11/Gloria_Serenity_General_021-1024x614.jpeg')">
+          <div class="card-bg"></div>
+          <div class="card-grad"></div>
+          <div class="card-meta">
+            <h3>Gloria Serenity</h3>
+            <span class="card-loc">TURKIET</span>
+            <span class="card-cta">Utforska <i>&rarr;</i></span>
+          </div>
+        </a>
+        <a class="card" href="index.html#destinations" data-reveal data-reveal-delay="80" style="--img:url('https://golfgetaways.se/wp-content/uploads/2025/11/KIAYT1_THE-DOME-ENTRACE_3-1024x683.jpg')">
+          <div class="card-bg"></div>
+          <div class="card-grad"></div>
+          <div class="card-meta">
+            <h3>Kempinski The Dome</h3>
+            <span class="card-loc">TURKIET</span>
+            <span class="card-cta">Utforska <i>&rarr;</i></span>
+          </div>
+        </a>
+        <a class="card" href="index.html#destinations" data-reveal data-reveal-delay="160" style="--img:url('https://golfgetaways.se/wp-content/uploads/2025/06/18TH-ASIA_HOTEL_VIEWS-1024x683.jpg')">
+          <div class="card-bg"></div>
+          <div class="card-grad"></div>
+          <div class="card-meta">
+            <h3>La Cala</h3>
+            <span class="card-loc">SPANIEN</span>
+            <span class="card-cta">Utforska <i>&rarr;</i></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="index.html#top" aria-label="Golf Getaways">
+          <img class="brand-logo" src="assets/GGGolfer2-1.png" alt="Golf Getaways" />
+        </a>
+        <p class="footer-tagline"><em>&mdash; Skräddarsydda golfresor sedan 2024.</em></p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Länkar</h4>
+        <ul class="footer-links">
+          <li><a href="index.html#top">Hem</a></li>
+          <li><a href="index.html#destinations">Destinationer</a></li>
+          <li><a href="index.html#about">Om oss</a></li>
+          <li><a href="index.html#news">Nyheter</a></li>
+          <li><a href="index.html#partners">Samarbetspartners</a></li>
+          <li><a href="index.html#contact">Kontakt</a></li>
+          <li><a href="index.html#terms">Villkor</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <ul class="footer-contact">
+          <li>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            GGA AB 559501-0579
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Kyrkogatan 1, 172 32 Sundbyberg
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+46883557">08 &ndash; 83 55 77</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:info@golfgetaways.se">info@golfgetaways.se</a>
+          </li>
+        </ul>
+        <div class="social">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9V14.9H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.5 2.9h-2.4V22A10 10 0 0 0 22 12z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col footer-col--nl">
+        <h4 class="footer-nl-title">Nyhetsbrev</h4>
+        <p class="footer-nl-sub">Få senaste nytt och erbjudanden inför din nästa drömresa.</p>
+        <form class="footer-newsletter" onsubmit="event.preventDefault(); this.reset(); this.classList.add('is-sent')" aria-label="Nyhetsbrev (footer)">
+          <label class="visually-hidden" for="nlEmail2">Email Address</label>
+          <input id="nlEmail2" type="email" required placeholder="din@email.se" autocomplete="email" />
+          <button type="submit">
+            <span>Skicka</span>
+            <i>&rarr;</i>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Golf Getaways. Alla rättigheter förbehållna.</p>
+      <p class="footer-credit"><em>Designad i Sverige.</em></p>
+    </div>
+  </footer>
+
+  <script src="script.js?v=9"></script>
+  <script src="golf-form.js?v=3" defer></script>
+</body>
+</html>
